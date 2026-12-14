@@ -1,0 +1,23 @@
+# Core configuration
+python-dotenv>=1.0.1
+
+# Local LLM integration (Ollama)
+ollama>=0.4.0
+
+# Database & SQL validation (used in Phases 2-7+)
+sqlalchemy>=2.0.30
+psycopg[binary]>=3.1.18
+sqlglot>=25.0.0
+
+# Data generation & processing (used in Phases 3, 8-10)
+faker>=25.0.0
+pandas>=2.2.0
+kagglehub>=1.0.0
+
+# Frontend UI & Backend API (used in Phases 9-10+)
+streamlit>=1.35.0
+fastapi>=0.115.0
+uvicorn>=0.30.0
+
+# Testing (used in Phases 4, 7, 11)
+pytest>=8.2.0
